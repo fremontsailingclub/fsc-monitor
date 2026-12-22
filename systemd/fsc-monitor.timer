@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Fremont Sailing Club availability check every 10 minutes
+
+[Timer]
+OnCalendar=*:0/10
+AccuracySec=15s
+Persistent=true
+Unit=fsc-monitor.service
+
+[Install]
+WantedBy=timers.target

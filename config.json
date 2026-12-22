@@ -1,0 +1,15 @@
+{
+  "url": "https://www.fremontsailingclub.org/",
+  "timeout_seconds": 15,
+  "retries": 2,
+  "retry_delay_seconds": 3,
+  "expected_status": 200,
+  "expected_text": "Fremont Sailing Club",
+  "ssl_warn_days": 14,
+  "user_agent": "fsc-monitor/1.0",
+  "db_path": "data/monitor.db",
+  "log_path": "data/monitor.log",
+  "notify": true,
+  "notify_on_ssl_warning": true,
+  "ssl_warn_cooldown_hours": 24
+}

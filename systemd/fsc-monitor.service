@@ -1,0 +1,11 @@
+[Unit]
+Description=Check availability of Fremont Sailing Club website
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/ralf/Work/fsc-monitor
+ExecStart=/usr/bin/python3 /home/ralf/Work/fsc-monitor/monitor.py check
+StandardOutput=journal
+StandardError=journal
